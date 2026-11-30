@@ -15,7 +15,7 @@ Code and results of the paper. Run the scripts from this folder, in order.
 Outputs are in `results/` and `figures/`.
 
 ```r
-remotes::install_github("ielbadisy/metasurv@v0.1.2")
+remotes::install_github("ielbadisy/metasurv")
 install.packages(c("survival", "metadat", "metafor", "meta", "survRM2", "RISCA"))
 ```
 
