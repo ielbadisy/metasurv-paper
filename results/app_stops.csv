@@ -1,0 +1,5 @@
+"case","message"
+"pignon shared control","Potentially dependent effects were detected through repeated `study_id` or `shared_control_id` values. Independent inverse-variance pooling is invalid."
+"riley OS and DFS","Incompatible `outcome` values across effects: DFS, OS."
+"riley one label","Potentially dependent effects were detected through repeated `study_id` or `shared_control_id` values. Independent inverse-variance pooling is invalid."
+"aortic 36 months","`tau` is beyond the last follow-up time of an arm; see `commontau()`."
