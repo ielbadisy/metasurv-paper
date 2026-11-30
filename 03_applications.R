@@ -69,4 +69,5 @@ fig("aortic_forest.pdf", 8, 3, forest(m24))
 fig("aortic_curve.pdf", 8, 3.2, {
   par(mfrow = c(1, 2), mar = c(4, 4.5, 1, 1)); plot(curve$rmst); plot(curve$surv)
 })
-fig("aortic_arms.pdf", 7, 4.6, plot(arms, labels = c("SAVR", "TAVR")))
+fig("aortic_arms.pdf", 7, 4.8, plot(arms, labels = c("SAVR", "TAVR"), col = c("#C4501B", "#2B5C8A"),
+  ylim = c(0.6, 1)))
